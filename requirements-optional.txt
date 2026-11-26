@@ -1,0 +1,4 @@
+# The simulation, scenario tool and tests use only the Python standard library.
+# These two packages are needed to rebuild the raw extract and figure.
+openpyxl==3.1.5
+matplotlib==3.10.7
